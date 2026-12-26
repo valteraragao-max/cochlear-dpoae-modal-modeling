@@ -1,0 +1,64 @@
+{
+  "model": "2D Modal DCT-II (Historical Baseline)",
+  "f2_hz": 4000.0,
+  "Z_me_Pa_s_m": 250000.0,
+  "fs_hz": 51200.0,
+  "nsubsteps": 1,
+  "runtime_s_per_pair": 1.21,
+  "single_level_55dB": {
+    "NH_uPa": 45.97,
+    "NH_latency_ms": 7.97,
+    "p1_smooth_uPa": 48.55,
+    "tau1_ms": 7.95,
+    "p2_rough_minus_smooth_uPa": 2.79,
+    "tau2_ms": 8.16,
+    "CHL_10dB_uPa": 4.6,
+    "CHL_drop_dB": -20.0,
+    "SNHL_alpha05_uPa": 47.26,
+    "SNHL_shift_dB": 0.24
+  },
+  "io_regression_30_75dB": {
+    "s_NH_uPa_per_dB": 9.114,
+    "S_NH_dB": 19.19,
+    "EDPT_NH_dB_SPL": 38.87,
+    "R2": 0.7478
+  },
+  "table4_io_sweep": [
+    {
+      "L2_dB_SPL": 30,
+      "NH_uPa": 2.585,
+      "CHL_10dB_uPa": 0.258,
+      "SNHL_alpha05_uPa": 2.658
+    },
+    {
+      "L2_dB_SPL": 40,
+      "NH_uPa": 8.174,
+      "CHL_10dB_uPa": 0.817,
+      "SNHL_alpha05_uPa": 8.405
+    },
+    {
+      "L2_dB_SPL": 50,
+      "NH_uPa": 25.849,
+      "CHL_10dB_uPa": 2.585,
+      "SNHL_alpha05_uPa": 26.578
+    },
+    {
+      "L2_dB_SPL": 60,
+      "NH_uPa": 81.743,
+      "CHL_10dB_uPa": 8.174,
+      "SNHL_alpha05_uPa": 84.046
+    },
+    {
+      "L2_dB_SPL": 70,
+      "NH_uPa": 258.494,
+      "CHL_10dB_uPa": 25.849,
+      "SNHL_alpha05_uPa": 265.776
+    },
+    {
+      "L2_dB_SPL": 75,
+      "NH_uPa": 459.675,
+      "CHL_10dB_uPa": 45.967,
+      "SNHL_alpha05_uPa": 472.624
+    }
+  ]
+}

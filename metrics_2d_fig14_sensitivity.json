@@ -1,0 +1,65 @@
+[
+  {
+    "config": "Eq. (12) original",
+    "xi0_nm": 20,
+    "eta_act": 0.0,
+    "nh_peak_upa": 45.97,
+    "latency_ms": 7.97,
+    "chl_10db_drop_db": -20.0,
+    "snhl_alpha05_drop_db": 0.24
+  },
+  {
+    "config": "Eqs. (13)-(14) (20 nm, 0.30)",
+    "xi0_nm": 20,
+    "eta_act": 0.3,
+    "nh_peak_upa": 46.07,
+    "latency_ms": 7.95,
+    "chl_10db_drop_db": -20.0,
+    "snhl_alpha05_drop_db": 0.22
+  },
+  {
+    "config": "Eqs. (13)-(14) (20 nm, 0.55)",
+    "xi0_nm": 20,
+    "eta_act": 0.55,
+    "nh_peak_upa": 46.0,
+    "latency_ms": 7.95,
+    "chl_10db_drop_db": -20.0,
+    "snhl_alpha05_drop_db": 0.23
+  },
+  {
+    "config": "Eqs. (13)-(14) (10 nm, 0.30)",
+    "xi0_nm": 10,
+    "eta_act": 0.3,
+    "nh_peak_upa": 46.47,
+    "latency_ms": 7.99,
+    "chl_10db_drop_db": -20.0,
+    "snhl_alpha05_drop_db": -0.07
+  },
+  {
+    "config": "Eqs. (13)-(14) (10 nm, 0.55)",
+    "xi0_nm": 10,
+    "eta_act": 0.55,
+    "nh_peak_upa": 46.79,
+    "latency_ms": 7.99,
+    "chl_10db_drop_db": -20.0,
+    "snhl_alpha05_drop_db": -0.13
+  },
+  {
+    "config": "Eqs. (13)-(14) (5 nm, 0.30)",
+    "xi0_nm": 5,
+    "eta_act": 0.3,
+    "nh_peak_upa": 4261.31,
+    "latency_ms": 23.22,
+    "chl_10db_drop_db": -9.95,
+    "snhl_alpha05_drop_db": -39.27
+  },
+  {
+    "config": "Eqs. (13)-(14) (5 nm, 0.55)",
+    "xi0_nm": 5,
+    "eta_act": 0.55,
+    "nh_peak_upa": 4205.59,
+    "latency_ms": 23.16,
+    "chl_10db_drop_db": -9.93,
+    "snhl_alpha05_drop_db": -39.14
+  }
+]

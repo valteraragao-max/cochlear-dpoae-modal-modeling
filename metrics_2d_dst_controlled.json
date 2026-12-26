@@ -1,0 +1,44 @@
+{
+  "model": "2D Modal DST-I (Controlled Benchmark, Eq. 12)",
+  "f2_hz": 4000.0,
+  "L2_dB_SPL": 55.0,
+  "L1_dB_SPL": 67.5,
+  "N": 400,
+  "fs_hz": 102400.0,
+  "nsubsteps": 2,
+  "dt_s": 4.883e-06,
+  "Z_me_Pa_s_m": 500.0,
+  "lambda_z_s_inv": 2573.0,
+  "dt_lambda_z": 0.0126,
+  "runtime_s_per_pair": 9.51,
+  "NH_uPa": 45.13,
+  "NH_latency_ms": 8.05,
+  "p1_smooth_uPa": 44.07,
+  "tau1_ms": 8.02,
+  "p2_rough_minus_smooth_uPa": 1.59,
+  "tau2_ms": 8.52,
+  "CHL_10dB_drop_dB": -19.93,
+  "SNHL_alpha05_shift_dB": -0.18,
+  "spatial_convergence_eps0": [
+    {
+      "N": 200,
+      "peak_uPa": 22.97,
+      "rel_error_vs_1600_pct": 19.09
+    },
+    {
+      "N": 400,
+      "peak_uPa": 22.54,
+      "rel_error_vs_1600_pct": 16.83
+    },
+    {
+      "N": 800,
+      "peak_uPa": 20.28,
+      "rel_error_vs_1600_pct": 5.12
+    },
+    {
+      "N": 1600,
+      "peak_uPa": 19.29,
+      "rel_error_vs_1600_pct": 0.0
+    }
+  ]
+}
