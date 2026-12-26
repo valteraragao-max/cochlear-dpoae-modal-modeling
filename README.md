@@ -23,7 +23,8 @@ Source code and reference simulation datasets supporting the comparative 1D/2D h
 - `metrics_2d_dct.json`: Consolidated metrics for the historical 2D DCT-II baseline.
 - `metrics_2d_dst_controlled.json`: Consolidated metrics for the controlled 2D DST-I benchmark (Eq. 12).
 - `metrics_2d_dst_audited.json`: Consolidated metrics for the audited active 2D DST-I formulation.
-
+- `metrics_2d_fig14_sensitivity.json`: Exploratory sensitivity metrics comparing Eq. (12) vs. Eqs. (13)–(14) (Figure 14; Table 6).
+  
 ## Quick Start
 
 ```bash
